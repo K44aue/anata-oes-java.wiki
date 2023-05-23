@@ -1,7 +1,7 @@
 
 # aula 23/05/23
 
-* Olá.java
+Olá.java
 
     public class Ola {
         public static void main(String[] args) {
