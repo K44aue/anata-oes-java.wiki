@@ -14,4 +14,6 @@ Olá.java
 https://replit.com/@K44aue/projeto-kotlin?v=1
 
 
-https://replit.com/@K44aue/KotlinInput?v=1
+https://replit.com/@K44aue/KotlinInput?v=1 nome, idade 
+
+https://replit.com/@K44aue/sei-la?v=1 contas
