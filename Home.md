@@ -22,4 +22,4 @@ https://replit.com/@K44aue/sei-la?v=1 contas
 
 # aula 29/05/23
 
-essa aula foi para desenvolver os codigo java que pode ser encontrado aqui https://replit.com/@K44aue/cod-java?v=1
+essa aula foi para desenvolver os codigo kotlin que pode ser encontrado aqui https://replit.com/@K44aue/cod-java?v=1
