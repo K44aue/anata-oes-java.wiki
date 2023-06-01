@@ -23,3 +23,9 @@ https://replit.com/@K44aue/sei-la?v=1 contas
 # aula 30/05/23
 
 essa aula foi para desenvolver os codigo kotlin que pode ser encontrado aqui https://replit.com/@K44aue/cod-java?v=1
+
+
+# aula 31/06/23
+
+Classes e objetos Kotlin
+Seguindo a premissa de que o Kotlin é uma linguagem de fácil aprendizado e simples semântica, o conceito de classes e objetos foi primeiro apresentado utilizando essa linguagem. Os exemplos podem ser encontrados https://replit.com/@K44aue/cod-kotlin?v=1
