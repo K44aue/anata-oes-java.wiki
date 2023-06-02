@@ -35,4 +35,4 @@ Seguindo a premissa de que o Kotlin é uma linguagem de fácil aprendizado e sim
 
 A linguagem Java é uma linguagem orientada a objetos. Isso quer dizer, que a fundamentação dos projetos escritos nessa linguagem deve seguir o paradigma de orientação a objetos, que basicamente, utiliza de classes contendo **atributos **para representar entidades, que em Java e outras linguagens do tipo, são comumente referidas como objetos.
 
-Para nível de exemplo, o código contendo uma demonstração de como uma classe funciona pode ser encontrada
+Para nível de exemplo, o código contendo uma demonstração de como uma classe funciona pode ser encontrada https://replit.com/@K44aue/cod?v=1
