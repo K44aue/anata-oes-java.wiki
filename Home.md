@@ -39,7 +39,8 @@ Para nível de exemplo, o código contendo uma demonstração de como uma classe
 
 # Kotlin imput
 
-' fun main(args: Array<String>) {
+  fun main(args: Array<String>) {
+
   println("Qual seu nome?")
   var texto=readLine()!!
   println("Seja Bem vindo " +texto)
