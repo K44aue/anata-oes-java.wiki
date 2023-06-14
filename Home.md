@@ -36,3 +36,29 @@ Seguindo a premissa de que o Kotlin é uma linguagem de fácil aprendizado e sim
 A linguagem Java é uma linguagem orientada a objetos. Isso quer dizer, que a fundamentação dos projetos escritos nessa linguagem deve seguir o paradigma de orientação a objetos, que basicamente, utiliza de classes contendo **atributos **para representar entidades, que em Java e outras linguagens do tipo, são comumente referidas como objetos.
 
 Para nível de exemplo, o código contendo uma demonstração de como uma classe funciona pode ser encontrada https://replit.com/@K44aue/cod?v=1
+
+# Kotlin imput
+
+'fun main(args: Array<String>) {
+  println("Qual seu nome?")
+  var texto=readLine()!!
+  println("Seja Bem vindo " +texto)
+
+   println("Digite um numero inteiro: ")
+  var num1=readLine ()!!
+    var x = num1.toInt()
+  println("Digite outro numero inteiro: ")
+  var num2= readLine ()!!
+    var y = num2.toInt()
+  var soma=x+y
+  var sub=x-y 
+  var mult=x*y
+  var div=x/y
+  var rest=x%y
+  println("O resultado da Soma é: " +soma)
+  println("O resultado da Subtração é: " +sub)
+  println("O resultado da Multiplicação é: " +mult)
+  println("O resultado da Divisão é: " +div)
+  println("O resto da divisão é: " +rest)
+ 
+}'
