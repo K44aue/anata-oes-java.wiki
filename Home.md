@@ -39,7 +39,7 @@ Para nível de exemplo, o código contendo uma demonstração de como uma classe
 
 # Kotlin imput
 
-## fun main(args: Array<String>) {
+' fun main(args: Array<String>) {
   println("Qual seu nome?")
   var texto=readLine()!!
   println("Seja Bem vindo " +texto)
@@ -61,4 +61,4 @@ Para nível de exemplo, o código contendo uma demonstração de como uma classe
   println("O resultado da Divisão é: " +div)
   println("O resto da divisão é: " +rest)
  
-}
+} '
